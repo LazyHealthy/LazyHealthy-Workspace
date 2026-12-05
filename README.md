@@ -29,3 +29,7 @@ Tiếp theo: Phase 2 — SRS & Use Cases, dựa trên Decision Log và BRD. Khô
 ## Phase 2 — Draft
 
 - [SRS & Use Case Analysis](docs/phase-02/README.md) — bản dự thảo v0.1, chờ PO review; không thay đổi phạm vi MVP đã duyệt.
+
+## Phase 3 — UI/UX Draft
+
+- [UI/UX Design v0.1](docs/phase-03/README.md) — sitemap, flows, design system, screen specs and prototype; pending review. PR #1 merged; P2-D01–12 remain open.
