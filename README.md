@@ -29,3 +29,7 @@ Tiếp theo: Phase 2 — SRS & Use Cases, dựa trên Decision Log và BRD. Khô
 ## Phase 2 — Draft
 
 - [SRS & Use Case Analysis](docs/phase-02/README.md) — bản dự thảo v0.1, chờ PO review; không thay đổi phạm vi MVP đã duyệt.
+
+## Phase 4 — System Architecture Draft
+
+- [System Architecture v0.1](docs/phase-04/README.md) — stack, modules, AI engine, sync, security, DevOps; proposed. Based on Phase 2 merged and Phase 3 UI draft PR #2. No scope changes.
