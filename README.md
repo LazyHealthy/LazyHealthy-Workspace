@@ -25,3 +25,7 @@ Giảm cân, tăng cân, tăng cơ; mục tiêu và thời hạn linh hoạt; l�
 BR = yêu cầu nghiệp vụ; RULE = quy tắc; WF = luồng; AC = kịch bản; D = quyết định; EP = epic. Chỉ coi quyết định PO trực tiếp xác nhận là Approved. Số liệu ví dụ là giả lập. Repo hiện công khai: không lưu hồ sơ thật, token, ảnh riêng, dữ liệu production. Không cung cấp chẩn đoán/điều trị.
 
 Tiếp theo: Phase 2 — SRS & Use Cases, dựa trên Decision Log và BRD. Không bắt đầu coding trước khi xác định các ràng buộc an toàn và dữ liệu cần thiết.
+
+## Phase 2 — Draft
+
+- [SRS & Use Case Analysis](docs/phase-02/README.md) — bản dự thảo v0.1, chờ PO review; không thay đổi phạm vi MVP đã duyệt.
